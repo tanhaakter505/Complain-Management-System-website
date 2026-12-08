@@ -1,0 +1,14 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local backups and exports
+*.bak
+*.old
+*.sql.zip
+
+# Local environment secrets (if you later move credentials to an env file)
+.env
+.env.*
